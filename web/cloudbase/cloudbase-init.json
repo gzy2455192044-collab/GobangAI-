@@ -1,0 +1,25 @@
+{
+    "envId": "your-env-id",
+    "framework": {
+        "plugins": {
+            "client": {
+                "name": "static",
+                "use": "@cloudbase/plugin-framework",
+                "config": {
+                    "appId": "gobangai",
+                    "entry": "frontend",
+                    "static": true
+                }
+            },
+            "analyze": {
+                "name": "node",
+                "use": "@cloudbase/plugin-framework",
+                "config": {
+                    "appId": "analyze",
+                    "entry": "cloudbase/functions/analyze",
+                    "runtime": "Nodejs18"
+                }
+            }
+        }
+    }
+}
